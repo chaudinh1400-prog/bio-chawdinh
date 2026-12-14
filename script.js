@@ -17,7 +17,7 @@ const CONFIG = {
     { emoji: "🚀", title: "Bump",      desc: "Bump của tôi",                url: "https://bump.app/i/jF4QCTdy7JBs", color: "orange" },
   ],
 
-  footer: "© 2026 chawdinh — Super Best Friend Forever",
+  footer: "© 2026 chawdinh — Super Best Friend Forever 🛞",
 };
 
 /* ======================= HÀM TIỆN ÍCH ======================= */
