@@ -2,7 +2,7 @@
 const CONFIG = {
   name: "chawdinh",
   handle: "@chawdinh",
-  avatar: "avatar.jpg",         
+  avatar: "avatar.jpg",
   avatarEmoji: "👾",
   bio: "Chào bạn! Mình là chawdinh. Lập trình, game và cà phê là ba thứ giữ mình sống. Ghé chơi nhé ✨",
   tags: ["💻 Code", "🎮 Game", "☕ Cà phê"],
@@ -14,8 +14,8 @@ const CONFIG = {
     { emoji: "🎵", title: "TikTok",    desc: "Video ngắn mỗi ngày",        url: "https://www.tiktok.com/@chawdinh",   color: "pink" },
     { emoji: "💛", title: "Locket",    desc: "Kết bạn để xem ảnh của mình", url: "https://locket.cam/hk_cd", color: "yellow" },
     { emoji: "💬", title: "Zalo",      desc: "Nhắn tin trực tiếp",         url: "https://zalo.me/0961222577",       color: "blue" },
+    { emoji: "🚀", title: "Bump",      desc: "Bump của tôi",                url: "https://bump.app/i/jF4QCTdy7JBs", color: "orange" },
   ],
-
 
   footer: "© 2026 chawdinh — Làm bằng cà phê ☕",
 };
@@ -72,7 +72,6 @@ function render() {
       <span class="text"><strong>${esc(l.title)}</strong><small>${esc(l.desc || "")}</small></span>
       <span class="arrow">→</span>
     </a>`).join("");
-
 }
 
 document.addEventListener("click", (e) => e.target.closest("[data-share]") && share());
