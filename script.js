@@ -17,7 +17,7 @@ const CONFIG = {
     { emoji: "🚀", title: "Bump",      desc: "Bump của tôi",                url: "https://bump.app/i/jF4QCTdy7JBs", color: "orange" },
   ],
 
-  footer: "© 2026 chawdinh — Làm bằng cà phê ☕",
+  footer: "© 2026 chawdinh — Chạy bằng cà phê ☕",
 };
 
 /* ======================= HÀM TIỆN ÍCH ======================= */
