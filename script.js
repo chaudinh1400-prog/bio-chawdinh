@@ -4,8 +4,8 @@ const CONFIG = {
   handle: "@chawdinh",
   avatar: "avatar.jpg",
   avatarEmoji: "👾",
-  bio: "Chào bạn! Mình là chawdinh. Lập trình, game và cà phê là ba thứ giữ mình sống. Ghé chơi nhé ✨",
-  tags: ["💻 Code", "🎮 Game", "☕ Cà phê"],
+  bio: "Chào bạn! Mình là chawdinh. Ngủ, game và cà phê là ba thứ giữ mình sống. Ghé chơi nhé ✨",
+  tags: ["🎮 Game", "☕ Cà phê"],
 
   // color: yellow | orange | pink | green | blue | white
   links: [
